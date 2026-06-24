@@ -26,7 +26,7 @@
         "ServiceTypes": [
             "Plasma/Applet"
         ],
-        "Version": "1.2.10",
+        "Version": "1.2.11",
         "Website": "https://github.com/Davide-sd/ip_address"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
